@@ -1,8 +1,8 @@
 Phiên bản SimpleFOC: 2.4.0
 
 Cấu hình: 
-PWM A: PA8
-PWM B: PA9
+PWM A: PA8 
+PWM B: PA9  
 PWM C: PA10
 Enable Gate: PB15
 
